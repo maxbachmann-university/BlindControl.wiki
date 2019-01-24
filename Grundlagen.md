@@ -1,0 +1,5 @@
+* [MQTT](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-MQTT)
+* [MQTT-SN](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-MQTT-SN)
+* [Thread](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-Thread)
+* [Ansible](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-Ansible)
+* [Home Assistant](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-Home-Assistant)
