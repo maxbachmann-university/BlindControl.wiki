@@ -46,7 +46,8 @@ Das folgende Beispiel zeigt einen beispielhaften Aufbau eines Playbooks (Weitere
       template:
         src: local.j2
         dest: /etc/dovecot/local.conf
-  notify:    - Reload doveco
+  notify:
+    - Reload dovecot
 ```
 Playbooks können zur Übersichtlichkeit, Kapselung der Teilaufgaben und Wiederverwendbarkeit in mehrere Plays aufgeteilt werden.
 ```yaml
@@ -58,3 +59,36 @@ Playbooks können zur Übersichtlichkeit, Kapselung der Teilaufgaben und Wiederv
     vars:
       http_port: 8080
 ```
+
+# Roles
+Aufgaben wie unter [Playbooks](#Playbooks) beschrieben zu konfigurieren wird schnell unübersichtlich. Diese Teilaufgaben können auch mit Roles beschrieben werden, die dann in die Playbooks eingebunden werden können. Durch diese Modularisierung sind die einzelnen Teilaufgaben klar voneinander getrennt. Dies verbessert die Übersichtlichkeit und sorgt für eine bessere Wiederverwendbarkeit der einzelnen Aufgaben in anderen Playbooks. Die Playbooks verknüpfen dementsprechend nur noch die in Rollen beschriebenden Aufgaben mit den einzelnen Hosts.
+```yaml
+---
+- hosts: webservers
+  roles:
+    - mysql
+    - apache
+    - wordpress 
+```
+
+Bei den einzelnen roles ist folgende Dateistruktur einzuhalten:
+```
+roles/
+    common/               # this hierarchy represents a "role"
+        tasks/            #
+            main.yml      #  <-- tasks file can include smaller files if warranted
+        handlers/         #
+            main.yml      #  <-- handlers file
+        templates/        #  <-- files for use with the template resource
+            ntp.conf.j2   #  <------- templates end in .j2
+        files/            #
+            bar.txt       #  <-- files for use with the copy resource
+            foo.sh        #  <-- script files for use with the script resource
+        vars/             #
+            main.yml      #  <-- variables associated with this role
+        defaults/         #
+            main.yml      #  <-- default lower priority variables for this role
+        meta/             #
+            main.yml      #  <-- role dependencies
+```
+Nähere Informationen zu den Konfigurationsmöglichkeiten mit Rollen finden sich in den Ansible [docs](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html)
