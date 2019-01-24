@@ -74,7 +74,7 @@ Aufgaben wie unter [Playbooks](#Playbooks) beschrieben zu konfigurieren wird sch
 Bei den einzelnen roles ist folgende Dateistruktur einzuhalten:
 ```
 roles/
-    common/               # this hierarchy represents a "role"
+    <name of the role>/   # this hierarchy represents a "role"
         tasks/            #
             main.yml      #  <-- tasks file can include smaller files if warranted
         handlers/         #
