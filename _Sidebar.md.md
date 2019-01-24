@@ -1,4 +1,4 @@
-![BlindControl](https://angularjs.org//img/AngularJS-large.png)
+![BlindControl](BlindControl.png)
 
   * [Home](https://github.com/maxbachmann/BlindControl/wiki/Home)
   * [Grundlagen](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen)
