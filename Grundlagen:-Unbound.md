@@ -3,12 +3,12 @@
 Um eine Internetseite aufzurufen wird die IP-Adresse (IPv4 bzw IPv6) des zugehörigen Servers benötigt. Dem Nutzer ist in der Regel allerdings nur der Domain-Name (z.B. www.example.com) bekannt, da diese wesentlich leichter zu merken sind. Die Übersetzung von Domain-Namen in IP-Adressen wird Namensauflösung genannt, der vom DNS (Domain Name System) zur Verfügung gestellt wird. 
 DNS ist ein hierarchisches Verzeichnissystem, das der Verwaltung des Namensraums (Domain-Name-Space) dient. Die Hauptaufgabe ist es Anfragen zur Namensauflösung zu beantworten.
 Jede DNS Anfrage durchläuft hierbei mehrere Stufen.
-Das folgende Beispiel beschreibt besipielsweise die Namensauflösung von ~~www.google.com~~:
+Das folgende Beispiel beschreibt beispielsweise die Namensauflösung von *www.google.com*:
 
 Die Anfrage wird an den Resolver auf dem eigenen Computer gestellt, der prüft ob er die Information bereits lokal gecacht vorliegen hat.
 Liegen die Informationen nicht lokal vor wird die Anfrage an einen rekursiven DNS Server (standardmäßig meist der des eigenen Internet Service Providers) weitergeleitet. Dieser wiederum prüft ob er die Informationen lokal gecacht hat.
-Hat der rekursive DNS Server die Informationen nicht vorliegen, so besitzt er eine Liste von Authoritativen DNS Nameservern, an die er nacheinander die Anfragen stellt. Jeder Teil einer Domain wie ~~www.google.com~~ liegt auf einem spezifischen Authoritativen DNS Nameserver vor. 
-Der Rekursive DNS Server verfügt über eine Liste von root Domain Nameservern. Die Root Domain Nameserver verfügen über die IP Addressen der Authoritativen DNS Nameservern für alle Top Level Domains (TLD) wie ~~.com~~ oder ~~.de~~. Der Rekursive DNS Nameserver fragt in dem Beispiel nach der IP Adresse für ~~.com~~. Nach dem selben Schema erfährt der Rekursive DNS Nameserver danach die IP Adressen der Authoritativen Domain Nameservern für ~~google.com~~ und schlussendlich ~~www.google.com~~.
+Hat der rekursive DNS Server die Informationen nicht vorliegen, so besitzt er eine Liste von Authoritativen DNS Nameservern, an die er nacheinander die Anfragen stellt. Jeder Teil einer Domain wie *www.google.com* liegt auf einem spezifischen Authoritativen DNS Nameserver vor. 
+Der Rekursive DNS Server verfügt über eine Liste von root Domain Nameservern. Die Root Domain Nameserver verfügen über die IP Addressen der Authoritativen DNS Nameservern für alle Top Level Domains (TLD) wie *.com* oder *.de*. Der Rekursive DNS Nameserver fragt in dem Beispiel nach der IP Adresse für *.com*. Nach dem selben Schema erfährt der Rekursive DNS Nameserver danach die IP Adressen der Authoritativen Domain Nameservern für *google.com* und schlussendlich *www.google.com*.
 
 ![Image of recursive DNS](recursive-dns.png)
 
