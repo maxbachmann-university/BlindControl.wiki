@@ -26,3 +26,23 @@ Das folgende Beispiel zeigt einen Beispielhaften Aufbau dieser Konfigurationsdat
 3.example.com
 192.168.100.5
 ```
+
+# Playbooks
+Playbooks beinhalten die Schritte die Ansible auf den einzelnen Systemen ausführen soll. Diese Aufgaben in Playbooks werden sequentiell abgearbeitet und können mit einer Datei im YAML (Yet Another Markup Language) beschrieben werden. Playbooks können zur Übersichtlichkeit, Kapselung der Teilaufgaben und Wiederverwendbarkeit in mehrere Plays aufgeteilt werden.
+Das folgende Beispiel zeigt einen beispielhaften Aufbau eines Playbooks:
+```yaml
+---
+- hosts: webservers
+  tasks:
+    - name: ensure apache is installed
+      apt:
+        name: apache2
+        state: present
+- hosts: mailservers
+  tasks:
+    - name: copy dovecot configuration
+      template:
+        src: local.j2
+        dest: /etc/dovecot/local.conf
+  notify:    - Reload doveco
+```
