@@ -12,16 +12,17 @@ Beispiele für solche Module sind:
 - template (Ermöglicht das Erstellen/Bearbeiten von Dateien entsprechend von templates)
 - Informationen über Module sind in den [docs](https://docs.ansible.com/ansible/latest/modules/modules_by_category.html) von ansible aufgelistet
 
-# Verwalten des Inventars in Textdateien
-Die von Ansible verwalteten Systeme werden standardmäßig in einer sehr simplen INI Datei in selbst gewählten Gruppen aufgelistet. Alternativ können diese Informationen aber auch von anderen Quellen bezogen werden.
+# Inventory
+Beim Inventory handelt es sich um eine Liste der Server die mit Ansible verwaltet werden sollen. Diese beinhaltet die entsprechenden IP-Adressen bzw die zugehörigen DNS-Namen. Konfiguriert wird das Inventory mit einer Textdatei im INI-Format, die sich standardmäßig in */etc/ansible/hosts* befindet, aber auch von anderen Orten bezogen werden kann. 
 
-Die INI Datei sieht hierbei folgendermaßen aus:
+Die Konfigurationsdatei ist in Gruppen unterteilt, auf denen jeweils die gleichen Aufgaben erfüllt werden sollen.
+Das folgende Beispiel zeigt einen Beispielhaften Aufbau dieser Konfigurationsdatei, wobei weitere Optionen für die Konfiguration auf der Ansible [docs](https://docs.ansible.com/ansible/latest/user_guide/intro_inventory.html)
 ```
 [webservers]
-www1.example.com
-www2.example.com
+1.example.com
+2.example.com
 
-[dbservers]
-db0.example.com
-db1.example.com
+[mailservers]
+3.example.com
+192.168.100.5
 ```
