@@ -1,6 +1,8 @@
+![Image of Ansible Logo](ansible-wide.png)
+
+
 # Allgemein
 Ansible ist eine Open Source IT Automations Software, die zur Konfiguration und Administration von Systemen genutzt werden kann.
-![Image of Ansible Logo](ansible-wide.png)
 
 # Gründe für Ansible
 Im Gegensatz zu vielen Alternative benötigt Ansible keine Agent-Software auf dem Zielsystem, sondern provisioniert das System mithilfe von SSH. Dadurch wird auf dem Zielsystem lediglich OpenSSH und Python benötigt. Weiterhin nutzt es die einfache Sprache YAML zur Beschreibung der automatisierten Aufgaben, was einen einfachen Einstieg ermöglicht.
