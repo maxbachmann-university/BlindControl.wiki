@@ -17,7 +17,8 @@ Beim Inventory handelt es sich um eine Liste der Server die mit Ansible verwalte
 
 Die Konfigurationsdatei ist in Gruppen unterteilt, auf denen jeweils die gleichen Aufgaben erfüllt werden sollen.
 Das folgende Beispiel zeigt einen Beispielhaften Aufbau dieser Konfigurationsdatei, wobei weitere Optionen für die Konfiguration auf der Ansible [docs](https://docs.ansible.com/ansible/latest/user_guide/intro_inventory.html)
-```
+
+```yaml
 [webservers]
 1.example.com
 2.example.com
@@ -28,8 +29,9 @@ Das folgende Beispiel zeigt einen Beispielhaften Aufbau dieser Konfigurationsdat
 ```
 
 # Playbooks
-Playbooks beinhalten die Schritte die Ansible auf den einzelnen Systemen ausführen soll. Diese Aufgaben in Playbooks werden sequentiell abgearbeitet und können mit einer Datei im YAML (Yet Another Markup Language) beschrieben werden. Playbooks können zur Übersichtlichkeit, Kapselung der Teilaufgaben und Wiederverwendbarkeit in mehrere Plays aufgeteilt werden.
-Das folgende Beispiel zeigt einen beispielhaften Aufbau eines Playbooks:
+Playbooks beinhalten die Schritte die Ansible auf den einzelnen Systemen ausführen soll. Diese Aufgaben in Playbooks werden sequentiell abgearbeitet und können mit einer Datei im YAML (Yet Another Markup Language) beschrieben werden.
+Das folgende Beispiel zeigt einen beispielhaften Aufbau eines Playbooks (Weitere Funktionen von Playbooks finden sich in den Ansible [docs](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html):
+
 ```yaml
 ---
 - hosts: webservers
@@ -45,4 +47,14 @@ Das folgende Beispiel zeigt einen beispielhaften Aufbau eines Playbooks:
         src: local.j2
         dest: /etc/dovecot/local.conf
   notify:    - Reload doveco
+```
+Playbooks können zur Übersichtlichkeit, Kapselung der Teilaufgaben und Wiederverwendbarkeit in mehrere Plays aufgeteilt werden.
+```yaml
+---
+- hosts: clt
+  tasks:
+    - include mysql.yml mysql_port=3306
+    - include apache.yml
+    vars:
+      http_port: 8080
 ```
