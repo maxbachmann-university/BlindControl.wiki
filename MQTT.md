@@ -5,3 +5,5 @@ Bei MQTT handelt es sich um ein einfaches TCP/IP basiertes Nachrichtenprotokoll,
 Ziele von MQTT sind neben einer hohen Zuverlässigkeit ein sparsamer Umgang mit Bandbreite und Ressourcen. Dadurch eignet sich MQTT auch zur Kommunikation mit mobilen Geräten bei denen Bandbreite und Ressourcen knapp sind. Für besonders stromsparende Geräte wie beispielsweise Sensoren gibt es weiterhin das Nachrichtenprotokoll MQTT-SN (MQTT for Sensor Networks), welches auf UDP und dadurch nicht den TCP/IP Stack benöþigt. Auf MQTT-SN wird <hier> näher eingegangen.
 
 ## Publish/Subscribe
+Der Nachrichtenaustausch bei MQTT funktioniert über das Publish/Subscribe Muster.
+Bei Publish/Subscribe kommuniziert der Sender der Nachricht nicht direkt mit dem Empfänger, sondern wendet sich an einen Broker, welcher die Zustellung der Nachricht übernimmt. Der Broker entkoppelt so den Sender vom Empfänger der Nachrichten. 
