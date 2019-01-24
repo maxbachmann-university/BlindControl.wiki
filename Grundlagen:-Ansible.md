@@ -1,3 +1,4 @@
+![Image of Yaktocat](ansible-wide.png)
 # Allgemein
 Ansible ist eine Open Source IT Automations Software, die zur Konfiguration und Administration von Systemen genutzt werden kann. 
 
