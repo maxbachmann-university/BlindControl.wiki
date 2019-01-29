@@ -1,1 +1,1 @@
-![Image of deployment diagram](Deployment_Diagram.jpg)
+![Image of deployment diagram](Deployment_Diagram.png)
