@@ -1,8 +1,8 @@
 ![Image of deployment diagram](Deployment_Diagram.png)
 
-# 1) Aufsetzen des Raspberry Pi
-Der Raspberry Pi dient als [OpenThread Border Router](https://openthread.io/guides/border-router) mit . Weiterhin läuft auf ihm [HomeAssistant]() als grafische Oberfläche zur Steuerung der Jalousien, sowie die Regler Software, die entsprechend der Sensordaten bzw. einer manuellen Steuerung die Jalousien steuert.
-Zur einfacheren Installation der benötigten Softwarekomponenten gibt es ein ansible script, welches die Einrichtung automatisiert.
+# 1) Aufsetzen des Raspberry Pi und des Network Co-Processor (NCP)
+Der Raspberry Pi dient als [OpenThread Border Router](https://openthread.io/guides/border-router) mit . Weiterhin läuft auf ihm [HomeAssistant]() als grafische Oberfläche zur Steuerung der Jalousien, sowie die Regler Software, die entsprechend der Sensordaten bzw. einer manuellen Steuerung die Jalousien steuert. Der Network Co-Processor dient als Verbindung zwischen dem Border Router (Raspberry Pi) und dem Sensor Modul (NRF52840) und wird auf einen [Nordic NRF52840 dongle]() geflasht.
+Zur einfacheren Installation der benötigten Softwarekomponenten auf dem Raspberry Pi, sowie zum flashen des NCP gibt es ein ansible script, welches die Einrichtung automatisiert. Hierzu muss der Nordic NRF52840 dongle via usb mit dem Raspberry Pi verbunden sein.
 
 ```bash
 # clone this repo
