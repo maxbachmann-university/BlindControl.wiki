@@ -19,6 +19,7 @@ ansible-playbook setup.yml
 ```
 
 # 2) Aufsetzen des Network Co-Processor (NCP)
+Der NCP lässt sich auf jedem NRF52840 board aufsetzen. In diesem Beispiel nutzen wir den Nordic NRF52840 dongle.
 
 # 3) Aufsetzen des Sensor Moduls
 
