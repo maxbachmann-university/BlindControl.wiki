@@ -1,4 +1,4 @@
-![Image of deployment diagram](Deployment_Diagram.png)
+![Image of deployment diagram](https://github.com/maxbachmann/BlindControl/blob/master/Dokumentation/DeploymentDiagramm/Deployment_Diagram.pdf)
 
 # 1) Aufsetzen des Raspberry Pi
 Der Raspberry Pi dient als [OpenThread Border Router](https://openthread.io/guides/border-router) mit . Weiterhin läuft auf ihm [HomeAssistant]() als grafische Oberfläche zur Steuerung der Jalousien, sowie die Regler Software, die entsprechend der Sensordaten bzw. einer manuellen Steuerung die Jalousien steuert.
