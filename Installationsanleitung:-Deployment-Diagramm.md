@@ -5,7 +5,17 @@ Der Raspberry Pi dient als [OpenThread Border Router](https://openthread.io/guid
 Zur einfacheren Installation der benötigten Softwarekomponenten gibt es ein ansible script, welches die Einrichtung automatisiert.
 
 ```bash
+# clone this repo
+git clone https://github.com/maxbachmann/BlindControl.git --depth=1
 
+# change to nextcloud13 directory
+cd BlindControl/ansible
+
+# install ansible and needed python modules
+./prepare_system.sh
+
+# run playbook
+ansible-playbook setup.yml
 ```
 
 # 2) Aufsetzen des Network Co-Processor (NCP)
