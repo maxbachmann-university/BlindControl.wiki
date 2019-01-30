@@ -6,7 +6,7 @@ Zur einfacheren Installation der benötigten Softwarekomponenten gibt es ein ans
 
 ```bash
 # clone this repo
-git clone https://github.com/maxbachmann/BlindControl.git --depth=1
+git clone https://github.com/maxbachmann/BlindControl.git --depth 1
 
 # change to nextcloud13 directory
 cd BlindControl/ansible
