@@ -1,0 +1,1 @@
+![UseCase Diagram](https://github.com/maxbachmann/BlindControl/blob/master/Dokumentation/UseCaseDiagramm/UseCase.png)
