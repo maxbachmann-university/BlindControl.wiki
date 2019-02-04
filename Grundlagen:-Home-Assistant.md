@@ -1,3 +1,3 @@
 # Smarthome Steuerung mit Home Assistant
 ## Allgemein
-Home Assistant ist ein open source Plattform zur Heimautomatisierung. Durch eine weltweite Community wird eine große Kompatibilität mit verschiedensten Smarthome Geräten ermöglicht. Die Software kann auf einem Raspberry Pi laufen und ist leicht zu installieren
+Home Assistant ist ein open source Plattform zur Heimautomatisierung. Durch eine weltweite Community wird eine große Kompatibilität mit verschiedensten Smarthome Geräten ermöglicht. Die Software kann auf einem Raspberry Pi laufen, ist leicht als image zu installieren und wird regelmäßig geupdated. Die Konfiguration des Home Assisant erfolgt über die "configuration.yaml" Datei. Viele Anwendungen sind schon realisiert und lassen sich über diese Datei schnell einbinden und anpassen, wodurch auch nicht Technikversierte ihre eigene, private und kostenlose Hausautomatisierung realisieren können.
