@@ -4,7 +4,7 @@ Das Projekt BlindControl entstand im Rahmen der Mikrocontroller Vorlesung des Do
 Dieses Wiki dokumentiert sämtliche Grundlagen und Arbeitsschritte, wie sie in der Vorlesung behandelt und angewandt wurden.
 Das fertige Projekt kann in dem zugehörigen [Git Repository](https://github.com/maxbachmann/BlindControl) auf Github angesehen und verwendet werden.
 
-# Problemstellung
+# Zugrundeliegende Problemstellung
 Die dem Projekt zugrundeliegende Idee ist die automatische Ansteuerung einer Jalousie mittels Home Assistant. Viele Jalousieen sind nur manuell zu steuern oder nur mit teurer Technik automatisiert. Dennoch birgt eine automatische Steuerung einen hohen Comfort, auf den auch andere Anwender nicht verzichten sollten.
 Anwendungsbeispiele sind Folgende:
 * Bei zu hoher Sonneneinstrahlung verdunkelt die Jalousie automatisch, um eine angenehme Raumtemperatur auch im Sommer zu wahren.
