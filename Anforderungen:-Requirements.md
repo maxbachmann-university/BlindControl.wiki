@@ -1,10 +1,10 @@
 # Anforderungen an das System BlindControl
 Legende:
-|* Kategorie: |
+|Kategorie: |
 |-------------------|
-|  * F = Funktional |
-|  * IF = Interface |
-|  * Q = Quality    |
+|F = Funktional |
+|IF = Interface |
+|Q = Quality    |
 * Verifikationsmethode: 
   * S(imiliaris)
   * I(nspection)
