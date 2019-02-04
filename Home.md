@@ -1,1 +1,3 @@
-Welcome to the BlindControl wiki!
+# **Willkommen zum BlindControl Wiki!**
+
+
