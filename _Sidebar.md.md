@@ -9,7 +9,7 @@
     * [Home Assistant](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-Home-Assistant)
     * [Unbound](https://github.com/maxbachmann/BlindControl/wiki/Grundlagen%3A-Unbound)
   * [Anforderungen](https://github.com/maxbachmann/BlindControl/wiki/Anforderungen)
-    * [Requirements](https://github.com/maxbachmann/BlindControl/wiki/Anforderungen%3A-MQTT)
+    * [Requirements](https://github.com/maxbachmann/BlindControl/wiki/Anforderungen%3A-Requirements)
     * [Use Case](https://github.com/maxbachmann/BlindControl/wiki/Anforderungen%3A-Use-Case)
   * [Arbeitsplan](https://github.com/maxbachmann/BlindControl/wiki/Arbeitsplan)
     * [Arbeitspakete](https://github.com/maxbachmann/BlindControl/wiki/Arbeitsplan%3A-Arbeitspaket)
