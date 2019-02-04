@@ -13,7 +13,7 @@ Der Rekursive DNS Server verfügt über eine Liste von root Domain Nameservern. 
 ![Image of recursive DNS](recursive-dns.png)
 
 # Probleme mit dem Vorgehen
-Die Verbindung zu den rekursiven DNS Nameservern in der Regel unverschlüsselt, was sowohl ein SIcherheits als auch ein Privatsphäreproblem darstellt, da die Daten mithilfe von man in the middle Angriffen eingesehen und modifiziert werden können. Zur Behebung dieses Problems können DoT (DNS over TLS) oder DoH (DNS over HTTPS) eingesetzt werden. Das Problem hierbei ist, dass viele rekursive DNS Nameserver diese Funktionen nicht unterstützen. Weiterhin wird auch auf Clientseite für verschlüsselte DNS Anfragen weitere Software benötigt, da die Software der meisten Router dies nicht unterstützt.
+Die Verbindung zu den rekursiven DNS Nameservern erfolgt in der Regel unverschlüsselt, was sowohl ein Sicherheits als auch ein Privatsphäreproblem darstellt, da die Daten mithilfe von "man in the middle" Angriffen eingesehen und modifiziert werden können. Zur Behebung dieses Problems können DoT (DNS over TLS) oder DoH (DNS over HTTPS) eingesetzt werden. Das Problem hierbei ist, dass viele rekursive DNS Nameserver diese Funktionen nicht unterstützen. Weiterhin wird auch auf Clientseite für verschlüsselte DNS Anfragen weitere Software benötigt, da die Software der meisten Router dies nicht unterstützt.
 Ein weiteres Problem ist, dass auch bei verschlüsselter Kommunikation mit den rekursiven DNS Nameserver, diese die Information zwangsgedrungen erhalten und diese Information auch Auswerten/Verkaufen können.
 
 # Unbound
