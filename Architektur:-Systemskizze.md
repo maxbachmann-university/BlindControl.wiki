@@ -1,0 +1,1 @@
+![Component Diagram](https://github.com/maxbachmann/BlindControl/blob/master/Dokumentation/ComponentDiagramm/Component.png)
