@@ -1,6 +1,6 @@
 # **Willkommen zum BlindControl Wiki!**
 # Allgemein
-Das Projekt BlindControl entstand im Rahmen der Mikrocontroller Vorlesung des Dozenten Hans Juergen Herpel an der [DHBW Ravensburg Campus Friedrichshafen](https://www.ravensburg.dhbw.de/startseite.html). Ziel war es, eine Projektentwicklung anhand eines selbstgewählten Beispiels zu durchlaufen, um die entsprechenden Vorgänge zu erlernen und zu dokumentieren.
+Das Projekt BlindControl entstand im Rahmen der Mikrocontroller Vorlesung des Dozenten Hans Jürgen Herpel an der [DHBW Ravensburg Campus Friedrichshafen](https://www.ravensburg.dhbw.de/startseite.html). Ziel ist es, eine Projektentwicklung anhand eines selbstgewählten Beispiels zu durchlaufen, um die entsprechenden Vorgänge zu erlernen und zu dokumentieren.
 Dieses Wiki dokumentiert sämtliche Grundlagen und Arbeitsschritte, wie sie in der Vorlesung behandelt und angewandt wurden.
 Das fertige Projekt kann in dem zugehörigen [Git Repository](https://github.com/maxbachmann/BlindControl) auf Github angesehen und verwendet werden.
 
