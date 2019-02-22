@@ -5,11 +5,11 @@ Dieses Wiki dokumentiert sämtliche Grundlagen und Arbeitsschritte, wie sie in d
 Das fertige Projekt kann in dem zugehörigen [Git Repository](https://github.com/maxbachmann/BlindControl) auf Github angesehen und verwendet werden.
 
 # Zugrundeliegende Problemstellung
-Die dem Projekt zugrundeliegende Idee ist die automatische Ansteuerung einer Jalousie mittels Home Assistant. Viele Jalousieen sind nur manuell zu steuern oder nur mit teurer Technik automatisiert. Dennoch birgt eine automatische Steuerung einen hohen Comfort, auf den auch andere Anwender nicht verzichten sollten.
+Die dem Projekt zugrundeliegende Idee ist die automatische Ansteuerung einer Jalousie mittels Home Assistant. Viele Jalousien sind nur manuell zu steuern oder nur mit teurer Technik automatisiert. Dennoch birgt eine automatische Steuerung einen hohen Comfort, auf den auch andere Anwender nicht verzichten sollten.
 Anwendungsbeispiele sind Folgende:
 * Bei zu hoher Sonneneinstrahlung verdunkelt die Jalousie automatisch, um eine angenehme Raumtemperatur auch im Sommer zu wahren.
-* Jalousieen sind durch ihren Aufbau sehr windanfällig und können leicht Schaden nehmen, oder gar anwesende Personen gefährden, sollte ein Sturm aufziehen. Auch hier kann eine Steuerung reagieren und die Jalousieen automatisiert hochfahren und so zu schützen.
+* Jalousien sind durch ihren Aufbau sehr windanfällig und können leicht Schaden nehmen, oder gar anwesende Personen gefährden, sollte ein Sturm aufziehen. Auch hier kann eine Steuerung reagieren und die Jalousieen automatisiert hochfahren und so zu schützen.
 * Zusätzlich zu der automatisierten Steuerung kann es auch vorkommen, dass ein Nutzer beispielsweise auf dem Sofa liegt und durch die Sonnen geblendet wird. Um nicht aufstehen und zum Schalter an der Wand laufen zu müssen, könnte eine Heimautomatisierung zum Einsatz kommen, in der eine manuelle Steuerung der Jalousieen integriert ist. Damit könnten diese mit dem Smartphone, das viele immer dabei haben, gesteuert werden.
-* Auch die nachträgliche Installation solcher Technik kann Probleme bereiten, wenn bspw. Leitungen von der Jalousie zu dem Steuerungsserver gelegt werden müssen. Dagegen ist eine auf Funk basierte Kommunikation der einzelnen Komponenten optimal.
+* Auch die nachträgliche Installation solcher Technik kann Probleme bereiten, wenn beispielsweise Leitungen von der Jalousie zu dem Steuerungsserver gelegt werden müssen. Dagegen ist eine auf Funk basierte Kommunikation der einzelnen Komponenten optimal.
 
 Auf Grundlage der genannten Anwensungssituationen wurden für das Projekt BlindControl die Anforderugen(Requirements) entworfen, sowie die Hardware und Software ausgewählt.
